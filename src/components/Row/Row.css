@@ -1,0 +1,17 @@
+.row {
+  display: flex;
+  flex: 1;
+  gap: 20px;
+  align-items: center;
+}
+
+.row > div {
+  flex: 1;
+  padding: 8px 12px;
+  color: #374151;
+  font-size: 14px;
+  font-weight: 400;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+}
